@@ -3,58 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ডেমো ফ্যাশন — মেয়েদের থ্রি-পিস ও কো-অর্ড সেট</title>
-<meta name="description" content="ডেমো ফ্যাশন — মেয়েদের থ্রি-পিস ও কো-অর্ড সেট। ক্যাশ অন ডেলিভারি, ৭ দিনে সহজ রিটার্ন।">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236E1423'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23F5E6C8' font-family='sans-serif' font-weight='bold'%3E%E0%A6%A1%3C/text%3E%3C/svg%3E">
+<title>ডেমো ফ্যাশন — ছেলেদের শার্ট, পাঞ্জাবি ও টি-শার্ট</title>
+<meta name="description" content="ডেমো ফ্যাশন — ছেলেদের শার্ট, পাঞ্জাবি ও টি-শার্ট। ক্যাশ অন ডেলিভারি, ৭ দিনে সহজ রিটার্ন।">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B2A4A'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23C9A227' font-family='sans-serif' font-weight='bold'%3E%E0%A6%A1%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#2A1518; --maroon:#6E1423; --maroon-deep:#4A0E18; --gold:#B08D3C;
-  --paper:#FBF6F1; --card:#fff; --line:#EADFD8; --muted:#7A6560;
-  --sage:#7A8B6F; --navy:#1F2A44;
+  --ink:#1A2433; --navy:#1B2A4A; --navy-deep:#0F1B2D; --gold:#C9A227;
+  --paper:#F5F7FA; --card:#fff; --line:#DCE3EC; --muted:#5A6B80;
+  --badge:#E67E22;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:"Hind Siliguri",system-ui,-apple-system,"Noto Sans Bengali",sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;font-size:16px}
-img{display:block;max-width:100%}
-a{color:var(--maroon)}
+a{color:var(--navy)}
 
-/* ---- header: one slim sticky bar ---- */
-header{background:var(--maroon-deep);color:#fff;padding:12px 16px;position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:12px}
+/* ---- header: one slim sticky bar, navy ---- */
+header{background:var(--navy-deep);color:#fff;padding:12px 16px;position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:12px}
 header .brand h1{font-size:20px;font-weight:700;line-height:1.2}
+header .brand h1 span{color:var(--gold)}
 header .brand p{font-size:13px;opacity:.85}
 header .wa-btn{background:var(--gold);color:#241505;text-decoration:none;font-weight:700;font-size:14px;padding:8px 14px;border-radius:8px;white-space:nowrap}
 @media(max-width:480px){header .brand p{display:none}.hero .cta-row{flex-direction:column}.hero .cta-row .btn{flex:none;width:100%}}
 
-/* ---- flash sale ---- */
-#flash{display:none;background:var(--maroon);color:#F5E6C8;text-align:center;padding:8px 12px;font-weight:600;font-size:14px}
-#flash b{color:#fff;font-variant-numeric:tabular-nums}
-
-/* ---- hero: the maroon three-piece carries the page ---- */
-.hero{max-width:960px;margin:0 auto;padding:16px 14px 4px}
-.hero figure{border-radius:16px;overflow:hidden}
-.hero figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.hero .panel{padding:18px 2px 6px}
+/* ---- hero: navy panel, gold frame ---- */
+.hero{max-width:960px;margin:0 auto;padding:20px 14px 8px}
+.hero .panel{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-deep) 100%);border-radius:16px;padding:26px 20px;color:#fff;position:relative}
+.hero .panel::after{content:"";position:absolute;inset:10px;border:1px solid rgba(201,162,39,.55);border-radius:12px;pointer-events:none}
 .hero h2{font-size:27px;font-weight:700;line-height:1.3}
-.hero .lede{font-size:16px;color:var(--muted);margin-top:6px;max-width:56ch}
-.hero .trust{margin-top:12px;font-size:14px;font-weight:600;color:var(--maroon)}
+.hero h2 span{color:var(--gold)}
+.hero .lede{font-size:16px;color:#C7D2E0;margin-top:8px;max-width:56ch}
+.hero .trust{margin-top:14px;font-size:14px;font-weight:600;color:#fff}
 .hero .trust span+span::before{content:"•";color:var(--gold);margin:0 8px}
-.hero .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-@media(min-width:720px){
-  .hero{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;align-items:center;padding-top:24px}
-  .hero figure img{aspect-ratio:1}
-  .hero h2{font-size:34px}
-  .hero .panel{padding:0}
-}
+.hero .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+@media(min-width:720px){.hero h2{font-size:34px}.hero .panel{padding:34px 30px}}
 @keyframes rise{from{opacity:0}to{opacity:1}}
-.hero figure,.hero .panel{animation:rise .6s ease both}
-@media (prefers-reduced-motion:reduce){.hero figure,.hero .panel{animation:none}.card-media img{animation:none}.btn,.wa-btn,.chip,.heart{transition:none}.btn:active,.wa-btn:active{transform:none;box-shadow:none}}
+.hero .panel{animation:rise .6s ease both}
+@media (prefers-reduced-motion:reduce){.hero .panel{animation:none}.ph{animation:none}.btn,.wa-btn{transition:none}.btn:active,.wa-btn:active{transform:none;box-shadow:none}}
 
 /* ---- nav: plain anchor row, scrolls away ---- */
 nav{display:flex;gap:18px;overflow-x:auto;padding:12px 16px;max-width:960px;margin:0 auto}
 nav a{white-space:nowrap;font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;padding-bottom:2px}
-nav a:hover{color:var(--maroon)}
+nav a:hover{color:var(--navy)}
 
 main{max-width:960px;margin:0 auto;padding:8px 14px 40px}
 section{margin:26px 0}
@@ -63,142 +54,120 @@ h2.sec::after{content:"";display:block;width:44px;height:3px;background:var(--go
 .sec-sub{font-size:14px;color:var(--muted);margin-bottom:12px}
 .note{font-size:13px;color:var(--muted)}
 
-/* ---- stories strip (kept as-is: swipe, tap to choose) ---- */
-.stories{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 12px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
-.stories::-webkit-scrollbar{display:none}
-.story{flex:0 0 118px;scroll-snap-align:start;cursor:pointer;text-align:center}
-.story img{width:118px;height:158px;object-fit:cover;border-radius:14px;border:2px solid var(--maroon)}
-.story .nm{font-size:13px;font-weight:600;line-height:1.3;margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.story .pr{font-size:13px;font-weight:700;color:var(--maroon)}
-
-/* ---- toolbar ---- */
-.toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
-.toolbar input,.toolbar select{padding:9px 12px;border:1px solid var(--line);border-radius:8px;font-size:15px;background:#fff;font-family:inherit;color:var(--ink)}
-.toolbar input{flex:1;min-width:160px}
-.chip{padding:6px 14px;border:1px solid var(--line);border-radius:20px;background:#fff;cursor:pointer;font-size:14px;font-family:inherit;color:var(--ink)}
-.chip.on{background:var(--maroon);color:#fff;border-color:var(--maroon)}
-
-/* ---- product cards: photo-led, no shadow, no repeated pills ---- */
+/* ---- product cards: placeholder-led, navy/gold ---- */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;perspective:900px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;display:flex;flex-direction:column;transform-style:preserve-3d;position:relative;transition:transform .15s ease-out,box-shadow .25s ease}
-.card-media{transform:translateZ(26px);overflow:hidden;border-radius:14px 14px 0 0}
-.card-media img{width:100%;aspect-ratio:1;object-fit:cover;cursor:pointer}
+.card-media{transform:translateZ(26px);overflow:hidden;border-radius:14px 14px 0 0;position:relative}
+.ph{width:100%;aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:linear-gradient(150deg,var(--navy) 0%,var(--navy-deep) 100%);color:#fff;text-align:center;padding:12px}
+.ph .big{font-size:26px;font-weight:700;line-height:1.25;color:#fff}
+.ph .big span{color:var(--gold)}
+.ph .coming{font-size:13px;color:#C7D2E0;border:1px solid rgba(201,162,39,.6);border-radius:20px;padding:3px 12px}
+.badge{position:absolute;top:10px;left:10px;background:var(--badge);color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:20px;z-index:2}
 .card .body{padding:12px;display:flex;flex-direction:column;gap:5px;flex:1;transform:translateZ(14px)}
 .card h3{font-size:16px;font-weight:700;line-height:1.35}
-.price{font-size:18px;font-weight:700;color:var(--maroon)}
-.meta{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px}
-.dot{width:12px;height:12px;border-radius:50%;display:inline-block;border:1px solid rgba(0,0,0,.15);flex:0 0 12px}
+.price{font-size:16px;font-weight:700;color:var(--navy)}
+.meta{font-size:13px;color:var(--muted)}
 .sizes{font-size:13px;color:var(--muted)}
-.stockline{font-size:13px;color:var(--muted)}
-.stockline.out{color:var(--maroon);font-weight:700}
-.stars{color:var(--gold);font-size:14px}
-.btn{display:block;text-align:center;background:var(--maroon);color:#fff;text-decoration:none;padding:11px;border-radius:10px;margin-top:auto;font-weight:700;font-size:15px}
-.btn.ghost{background:#fff;color:var(--maroon);border:1px solid var(--maroon)}
-.heart{background:none;border:none;cursor:pointer;align-self:flex-end;padding:2px;line-height:0}
-.heart svg{width:22px;height:22px;fill:none;stroke:var(--maroon);stroke-width:1.8}
-.heart.on svg{fill:var(--maroon)}
+.btn{display:block;text-align:center;background:var(--navy);color:#fff;text-decoration:none;padding:11px;border-radius:10px;margin-top:auto;font-weight:700;font-size:15px}
+.btn.ghost{background:#fff;color:var(--navy);border:1px solid var(--navy)}
+.card.tilting{box-shadow:0 14px 28px rgba(15,27,45,.18)}
+@media (hover:hover) and (pointer:fine){.card{will-change:transform}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@media (hover:none),(pointer:coarse){
+  .ph{animation:floaty 5s ease-in-out infinite}
+  #grid .card:nth-child(2) .ph{animation-delay:1.2s}
+  #grid .card:nth-child(3) .ph{animation-delay:2.4s}
+}
+.btn{box-shadow:0 2px 0 rgba(15,27,45,.85);transition:transform .12s ease,box-shadow .12s ease}
+.btn.ghost{box-shadow:0 2px 0 rgba(27,42,74,.35)}
+.btn:active{transform:translateY(2px);box-shadow:0 0 0 rgba(0,0,0,0)}
+.wa-btn{box-shadow:0 2px 0 rgba(15,27,45,.5);transition:transform .12s ease,box-shadow .12s ease}
+.wa-btn:active{transform:translateY(2px);box-shadow:0 0 0 rgba(0,0,0,0)}
+
+/* ---- features strip on navy ---- */
+.features{background:var(--navy);border-radius:14px;padding:18px 16px;display:grid;grid-template-columns:repeat(2,1fr);gap:14px;color:#fff}
+.features div{font-size:14px;font-weight:600;line-height:1.5}
+.features div b{display:block;color:var(--gold);font-size:15px}
+@media(min-width:720px){.features{grid-template-columns:repeat(4,1fr)}}
 
 .policy{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
 .policy li{margin-left:18px;margin-bottom:6px}
 .policy p{margin-bottom:8px}
 table{border-collapse:collapse;width:100%;background:#fff}
 th,td{border:1px solid var(--line);padding:9px;text-align:center;font-size:14px}
-th{background:var(--maroon-deep);color:#fff;font-weight:600}
-#detail{position:fixed;inset:0;background:rgba(20,8,10,.65);display:none;z-index:20;overflow:auto}
-#detail .box{background:#fff;max-width:520px;margin:24px auto;border-radius:16px;padding:16px}
-#detail img{width:100%;border-radius:10px}
-#detail .close{float:right;font-size:22px;cursor:pointer;border:none;background:none;color:var(--ink)}
-.review{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:8px}
-input[type=text],input[type=file]{padding:10px 12px;border:1px solid var(--line);border-radius:8px;font-size:15px;width:100%;font-family:inherit}
-#tryonCanvas{max-width:100%;border:1px solid var(--line);border-radius:10px;background:#fff}
-footer{background:var(--maroon-deep);color:#F5E6C8;text-align:center;font-size:14px;padding:24px 16px;margin-top:12px}
+th{background:var(--navy-deep);color:#fff;font-weight:600}
+input[type=text]{padding:10px 12px;border:1px solid var(--line);border-radius:8px;font-size:15px;width:100%;font-family:inherit}
+footer{background:var(--navy-deep);color:#C7D2E0;text-align:center;font-size:14px;padding:24px 16px;margin-top:12px}
 footer a{color:#fff}
-
-/* ---- 3D styling (6 Dec 2026) — transform/opacity only, no libraries ----
-   True rotatable 3D garment models were NOT added: no free tool builds
-   accurate 3D clothing from photos. This is 3D depth + tilt on the real
-   photos instead. All motion off under prefers-reduced-motion. */
-.hero{perspective:1100px}
-.hero-scene{transform-style:preserve-3d;will-change:transform;position:relative}
-.hero-frame{position:absolute;inset:0;border:2px solid var(--gold);border-radius:18px;transform:translateZ(-26px) translate(14px,14px);pointer-events:none}
-.hero-scene figure{transform:translateZ(30px)}
-.hero .panel{transform:translateZ(18px)}
-.card.tilting{box-shadow:0 14px 28px rgba(42,21,24,.16)}
-@media (hover:hover) and (pointer:fine){.card{will-change:transform}}
-@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
-@media (hover:none),(pointer:coarse){
-  .card-media img{animation:floaty 5s ease-in-out infinite}
-  #grid .card:nth-child(2) .card-media img{animation-delay:1.2s}
-  #grid .card:nth-child(3) .card-media img{animation-delay:2.4s}
-}
-.btn{box-shadow:0 2px 0 rgba(74,14,24,.85);transition:transform .12s ease,box-shadow .12s ease}
-.btn.ghost{box-shadow:0 2px 0 rgba(110,20,35,.35)}
-.btn:active{transform:translateY(2px);box-shadow:0 0 0 rgba(0,0,0,0)}
-.wa-btn{box-shadow:0 2px 0 rgba(74,14,24,.5);transition:transform .12s ease,box-shadow .12s ease}
-.wa-btn:active{transform:translateY(2px);box-shadow:0 0 0 rgba(0,0,0,0)}
-.chip{transition:transform .12s ease}
-.chip:active{transform:scale(.96)}
-.heart{transition:transform .12s ease}
-.heart:active{transform:scale(.85)}
+footer b{color:var(--gold)}
 </style>
 </head>
 <body>
 <header>
   <div class="brand">
-    <h1>ডেমো ফ্যাশন</h1>
-    <p>মেয়েদের থ্রি-পিস ও কো-অর্ড সেট</p>
+    <h1>ডেমো <span>ফ্যাশন</span></h1>
+    <p>ছেলেদের ফ্যাশন</p>
   </div>
   <a class="wa-btn" href="https://wa.me/8801868809421?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank">হোয়াটসঅ্যাপে অর্ডার করুন</a>
 </header>
-<div id="flash"><span id="flashTitle"></span> — শেষ হতে বাকি <b id="flashTimer"></b></div>
 
 <section class="hero">
-  <div class="hero-scene"><div class="hero-frame" aria-hidden="true"></div><figure><img src="images/maroon-three-piece.webp" alt="সোনালি এমব্রয়ডারিসহ মেরুন থ্রি-পিস"></figure></div>
   <div class="panel">
-    <h2>ঘরে বসে পছন্দের থ্রি-পিস অর্ডার করুন</h2>
-    <p class="lede">মেরুন থ্রি-পিস, সেজ গ্রিন কো-অর্ড সেট আর নেভি ব্লু থ্রি-পিস — তিনটি পণ্য, তিনটি রং। পণ্য হাতে পেয়ে টাকা দিন।</p>
+    <h2>ছেলেদের <span>শার্ট, পাঞ্জাবি</span> ও টি-শার্ট</h2>
+    <p class="lede">ক্যাজুয়াল কটন শার্ট, প্রিমিয়াম পাঞ্জাবি আর ক্লাসিক টি-শার্ট — ঘরে বসে অর্ডার করুন, পণ্য হাতে পেয়ে টাকা দিন।</p>
     <p class="trust"><span>ক্যাশ অন ডেলিভারি</span><span>সারা দেশে ডেলিভারি ৳১৫০</span><span>৭ দিনের রিটার্ন</span></p>
     <div class="cta-row">
-      <a class="btn" href="https://wa.me/8801868809421?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" style="flex:1">হোয়াটসঅ্যাপে অর্ডার করুন</a>
-      <a class="btn ghost" href="#products" style="flex:1">পণ্য দেখুন</a>
+      <a class="btn" href="https://wa.me/8801868809421?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" style="flex:1;background:var(--gold);color:#241505">হোয়াটসঅ্যাপে অর্ডার করুন</a>
+      <a class="btn ghost" href="#products" style="flex:1;background:transparent;color:#fff;border-color:#fff">পণ্য দেখুন</a>
     </div>
-    <p class="note" style="margin-top:10px">দাম শুরু ৳১,৪৫০ থেকে • দোকান খোলে সকাল ৯টায় • অর্ডারের পর দোকান থেকে ফোনে নিশ্চিত করা হবে</p>
+    <p class="note" style="margin-top:10px;color:#C7D2E0">দোকান খোলে সকাল ৯টায় • কুপন WELCOME10-এ ১০% ছাড় • অর্ডারের পর দোকান থেকে ফোনে নিশ্চিত করা হবে</p>
   </div>
 </section>
 
 <nav>
-  <a href="#products">পণ্য</a><a href="#reviews">রিভিউ</a><a href="#sizeguide">সাইজ গাইড</a>
+  <a href="#products">পণ্য</a><a href="#sizeguide">সাইজ গাইড</a>
   <a href="#delivery">ডেলিভারি</a><a href="#return">রিটার্ন</a><a href="#track">অর্ডার ট্র্যাক</a>
-  <a href="#tryon">ট্রাই-অন</a><a href="#saved">সেভ করা</a>
 </nav>
 <main>
   <section id="products">
     <h2 class="sec">পণ্য</h2>
-    <p class="sec-sub">টেনে দেখুন — পছন্দের পণ্যে চাপ দিলেই বেছে নিতে পারবেন</p>
-    <div class="stories" id="stories"></div>
-    <div class="toolbar">
-      <input type="text" id="q" placeholder="খুঁজুন — যেমন: মেরুন থ্রি-পিস">
-      <select id="cat"><option value="">সব ক্যাটাগরি</option></select>
-      <select id="price"><option value="">সব দাম</option><option value="0-1500">৳১৫০০ পর্যন্ত</option><option value="1500-2000">৳১৫০০–২০০০</option></select>
-      <select id="sort"><option value="pop">জনপ্রিয়তা</option><option value="low">দাম: কম থেকে বেশি</option><option value="high">দাম: বেশি থেকে কম</option></select>
-    </div>
-    <div id="chips" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px"></div>
+    <p class="sec-sub">পছন্দের পণ্যে চাপ দিলেই হোয়াটসঅ্যাপে অর্ডার করতে পারবেন</p>
     <div class="grid" id="grid"></div>
     <p class="note" id="count"></p>
+    <p class="note">দাম জানতে পণ্যের নিচের বোতাম চাপুন — হোয়াটসঅ্যাপে দাম জানিয়ে দেওয়া হবে।</p>
   </section>
 
-  <section id="recent"><h2 class="sec">সম্প্রতি দেখেছেন</h2><div class="grid" id="recentGrid"></div><p class="note" id="recentNote">এখনো কিছু দেখেননি।</p></section>
+  <section>
+    <div class="features">
+      <div><b>ক্যাশ অন ডেলিভারি</b>পণ্য হাতে পেয়ে টাকা দিন</div>
+      <div><b>সারা দেশে ডেলিভারি</b>ফ্ল্যাট ৳১৫০ — ঢাকায় ২-৩ দিন, বাইরে ৩-৫ দিন</div>
+      <div><b>৭ দিনের রিটার্ন</b>সহজ রিটার্ন ও এক্সচেঞ্জ</div>
+      <div><b>ফোনে কনফার্মেশন</b>অর্ডারের পর দোকান থেকে ফোন করা হবে</div>
+    </div>
+  </section>
 
-  <section id="reviews"><h2 class="sec">কাস্টমার রিভিউ</h2><div id="reviewList"></div></section>
-
-  <section id="sizeguide"><h2 class="sec">সাইজ গাইড</h2><div class="policy">
+  <section id="sizeguide"><h2 class="sec">ছেলেদের সাইজ গাইড</h2><div class="policy">
     <p>উচ্চতা ও ওজন অনুযায়ী সঠিক সাইজ বেছে নিন — ভুল সাইজে রিটার্ন কমবে। হোয়াটসঅ্যাপে উচ্চতা-ওজন লিখলেও এজেন্ট সাইজ সাজিয়ে দেবে।</p>
-    <table id="sizeTable"><tr><th>সাইজ</th><th>উচ্চতা (সেমি)</th><th>ওজন (কেজি)</th></tr></table>
+    <table><tr><th>সাইজ</th><th>উচ্চতা (সেমি)</th><th>ওজন (কেজি)</th></tr>
+    <tr><td><b>S</b></td><td>১৫০–১৬০</td><td>৪০–৫০</td></tr>
+    <tr><td><b>M</b></td><td>১৫৫–১৬৮</td><td>৪৮–৬০</td></tr>
+    <tr><td><b>L</b></td><td>১৬০–১৭৫</td><td>৫৮–৭২</td></tr>
+    <tr><td><b>XL</b></td><td>১৬৮–১৮২</td><td>৭০–৮৫</td></tr></table>
   </div></section>
 
-  <section id="delivery"><h2 class="sec">ডেলিভারি তথ্য</h2><div class="policy" id="deliveryInfo"></div></section>
+  <section id="delivery"><h2 class="sec">ডেলিভারি তথ্য</h2><div class="policy"><ul>
+    <li>ঢাকার ভিতরে ডেলিভারি চার্জ ৳১৫০ — সময় ২-৩ দিন</li>
+    <li>ঢাকার বাইরে ডেলিভারি চার্জ ৳১৫০ — সময় ৩-৫ দিন</li>
+    <li>পেমেন্ট: ক্যাশ অন ডেলিভারি — পণ্য হাতে পেয়ে টাকা দিন।</li>
+    <li>অর্ডারের পর দোকান থেকে ফোনে নিশ্চিত করা হবে।</li>
+  </ul></div></section>
 
-  <section id="return"><h2 class="sec">রিটার্ন ও এক্সচেঞ্জ নীতি</h2><div class="policy" id="returnInfo"></div></section>
+  <section id="return"><h2 class="sec">রিটার্ন ও এক্সচেঞ্জ নীতি</h2><div class="policy"><ul>
+    <li>৭ দিনের মধ্যে সহজ রিটার্ন/এক্সচেঞ্জ — পণ্য অব্যবহৃত থাকতে হবে, ট্যাগ লাগানো থাকতে হবে।</li>
+    <li>সাইজ না মিললে বিনামূল্যে এক্সচেঞ্জ।</li>
+    <li>রিটার্ন করতে হোয়াটসঅ্যাপে "রিটার্ন করতে চাই" লিখে অর্ডার নম্বর দিন।</li>
+    <li>কুপন WELCOME10 — ১০% ছাড়।</li>
+  </ul></div></section>
 
   <section id="track"><h2 class="sec">অর্ডার ট্র্যাক করুন</h2><div class="policy">
     <p>অর্ডার নম্বরটি লিখুন (যেমন ORD-20261203-0001), তারপর হোয়াটসঅ্যাপে গিয়ে নম্বরটি পাঠালেই এজেন্ট জানিয়ে দেবে অর্ডারটি কোন ধাপে আছে — নিশ্চিত, প্যাকিং, পাঠানো, ডেলিভারি।</p>
@@ -209,135 +178,52 @@ footer a{color:#fff}
     </div>
     <p class="note">অর্ডারের তথ্য শুধু আপনার — তাই ওয়েবসাইটে নম্বর দিয়ে সরাসরি দেখা যায় না, হোয়াটসঅ্যাপে এজেন্টই জানাবে।</p>
   </div></section>
-
-  <section id="tryon"><h2 class="sec">ট্রাই-অন প্রিভিউ</h2><div class="policy">
-    <p>নিজের ছবি দিন, ড্রেসটি বেছে নিন — ছবির উপর ড্রেসের প্রিভিউ দেখাবে। <b>এটা শুধু প্রিভিউ, আসল ফিট নয়</b> — আসল AI ট্রাই-অন নয়, সাধারণ ছবি-উপরে-ছবি।</p>
-    <input type="file" id="tryonFile" accept="image/*">
-    <div style="margin:8px 0"><select id="tryonDress" style="width:100%"></select></div>
-    <canvas id="tryonCanvas" width="500" height="500"></canvas>
-    <p class="note">ছবি আপনার ফোনেই থাকে — কোথাও আপলোড হয় না।</p>
-  </div></section>
-
-  <section id="saved"><h2 class="sec">সেভ করা পণ্য</h2><div class="grid" id="savedGrid"></div><p class="note" id="savedNote">এখনো কিছু সেভ করেননি — পণ্যের হার্ট চাপুন।</p></section>
 </main>
-<div id="detail"><div class="box"><button class="close" onclick="closeDetail()">✕</button><div id="detailBody"></div></div></div>
-<footer>ডেমো ফ্যাশন — সকাল ৯টা থেকে রাত ৯টা • হোয়াটসঅ্যাপ 01868-809421<br>ক্যাশ অন ডেলিভারি • ৭ দিনে সহজ রিটার্ন • <span id="footYear"></span></footer>
+<footer><b>ডেমো ফ্যাশন</b> — ছেলেদের ফ্যাশন • সকাল ৯টা থেকে রাত ৯টা • হোয়াটসঅ্যাপ 01868-809421<br>ক্যাশ অন ডেলিভারি • ৭ দিনে সহজ রিটার্ন • <span id="footYear"></span></footer>
 <script>
-let SHOP={},PRODUCTS=[],saved=JSON.parse(localStorage.getItem('df_saved')||'[]'),
-    recent=JSON.parse(localStorage.getItem('df_recent')||'[]');
+let PRODUCTS=[];
 const $=id=>document.getElementById(id);
-const tk=n=>('৳'+Number(n).toLocaleString('en-IN'));
 const WA='8801868809421';
-const waLink=p=>'https://wa.me/'+WA+'?text='+encodeURIComponent('আসসালামু আলাইকুম, আমি '+p.name+' ('+tk(p.price)+') অর্ডার করতে চাই।');
-const HEART='<svg viewBox="0 0 24 24" aria-label="সেভ করুন"><path d="M12 21s-7.5-4.7-9.7-9.2C.7 8.6 2.6 5 6.1 5c2 0 3.4 1.1 4.2 2.4h3.4C14.5 6.1 15.9 5 17.9 5c3.5 0 5.4 3.6 3.8 6.8C19.5 16.3 12 21 12 21z" transform="scale(0.92) translate(1,1)"/></svg>';
-const COLOUR_DOT={'মেরুন':'#6E1423','সেজ গ্রিন':'#7A8B6F','নেভি ব্লু':'#1F2A44'};
-function stars(r){if(!r)return '';let s='';for(let i=1;i<=5;i++)s+=i<=Math.round(r)?'★':'☆';return '<span class="stars">'+s+'</span> ';}
-
+const waLink=p=>'https://wa.me/'+WA+'?text='+encodeURIComponent('আসসালামু আলাইকুম, আমি '+p.name+' অর্ডার করতে চাই। দামটা জানাবেন?');
+function phHTML(p){
+  const label=p.name||p.category||'';
+  const words=label.split(' ');
+  const first=words[0], rest=words.slice(1).join(' ');
+  return '<div class="ph"><div class="big">'+first+(rest?'<br><span>'+rest+'</span>':'')+'</div><div class="coming">ছবি আসছে</div></div>';
+}
+function cardHTML(p){
+  return '<div class="card"><div class="card-media"><span class="badge">নতুন</span>'+phHTML(p)+'</div>'
+  +'<div class="body"><h3>'+p.name+'</h3><div class="price">দাম জানতে WhatsApp করুন</div>'
+  +'<div class="meta">'+(p.category||'')+'</div>'
+  +'<div class="sizes">সাইজ: '+((p.sizes||[]).join(' ')||'-')+'</div>'
+  +'<a class="btn" href="'+waLink(p)+'" target="_blank">অর্ডার করুন</a>'
+  +'</div></div>';
+}
 async function load(){
-  try{SHOP=await (await fetch('shop.json')).json();}catch(e){SHOP={};}
   try{PRODUCTS=await (await fetch('products.json')).json();}catch(e){PRODUCTS=[];}
+  if(PRODUCTS.products)PRODUCTS=PRODUCTS.products;
   if(!Array.isArray(PRODUCTS))PRODUCTS=[];
-  renderFlash();renderCats();renderTable();renderInfo();renderReviews();renderGrid();renderSaved();renderRecent();fillTryon();renderStories();
+  $('grid').innerHTML=PRODUCTS.map(cardHTML).join('')||'<p>কোনো পণ্য পাওয়া যায়নি।</p>';
+  $('count').textContent=PRODUCTS.length+'টি পণ্য দেখানো হচ্ছে।';
   $('footYear').textContent=new Date().getFullYear();
 }
-function renderStories(){$('stories').innerHTML=PRODUCTS.map(p=>'<div class="story" onclick="openDetail(\''+p.id+'\')"><img loading="lazy" src="'+p.image_url+'" alt="'+p.name+'"><div class="nm">'+p.name+'</div><div class="pr">'+tk(p.price)+'</div></div>').join('');}
-function flashLeft(){const e=SHOP.flash_sale&&SHOP.flash_sale.ends_at;if(!e)return null;const d=new Date(e)-Date.now();return d>0?d:null;}
-function renderFlash(){const ms=flashLeft();if(ms==null)return;$('flash').style.display='block';$('flashTitle').textContent=SHOP.flash_sale.title||'ফ্ল্যাশ সেল';
-  const tick=()=>{let s=Math.floor((new Date(SHOP.flash_sale.ends_at)-Date.now())/1000);if(s<=0){$('flash').style.display='none';return;}
-  $('flashTimer').textContent=Math.floor(s/3600)+' ঘণ্টা '+Math.floor(s%3600/60)+' মিনিট '+s%60+' সেকেন্ড';};tick();setInterval(tick,1000);}
-function renderCats(){const cats=[...new Set(PRODUCTS.map(p=>p.category).filter(Boolean))];
-  $('cat').innerHTML='<option value="">সব ক্যাটাগরি</option>'+cats.map(c=>'<option>'+c+'</option>').join('');
-  $('chips').innerHTML=cats.map(c=>'<button class="chip" onclick="chipCat(\''+c+'\')">'+c+'</button>').join('');}
-function chipCat(c){$('cat').value=c;renderGrid();}
-function stockLine(p){const s=p.stock==null?null:Number(p.stock);if(s===null)return '';if(s<=0)return '<div class="stockline out">স্টক শেষ</div>';return '<div class="stockline">এখন '+s+'টা আছে</div>';}
-function ratingLine(p){if(p.rating)return stars(p.rating)+'('+(p.review_count||0)+' রিভিউ)';return '<span class="note">নতুন পণ্য — এখনো রিভিউ নেই</span>';}
-function colourDot(p){const c=COLOUR_DOT[p.colour]||'#999';return '<span class="dot" style="background:'+c+'"></span>';}
-function cardHTML(p){return '<div class="card"><div class="card-media"><img loading="lazy" src="'+p.image_url+'" alt="'+p.name+'" onclick="openDetail(\''+p.id+'\')"></div>'
- +'<div class="body"><button class="heart'+(saved.includes(p.id)?' on':'')+'" onclick="toggleSave(\''+p.id+'\',this)" aria-label="সেভ করুন">'+HEART+'</button>'
- +'<h3>'+p.name+'</h3><div class="price">'+tk(p.price)+'</div><div class="meta">'+colourDot(p)+(p.colour||'')+' • '+(p.material||'')+'</div>'
- +'<div class="sizes">সাইজ: '+((p.sizes||[]).join(' ')||p.size||'-')+'</div>'
- +'<div>'+ratingLine(p)+'</div>'+stockLine(p)
- +(p.stock>0?'<a class="btn" href="'+waLink(p)+'" target="_blank">অর্ডার করুন</a>':'<a class="btn ghost" href="'+waLink(p)+'" target="_blank">স্টক এলে জানতে চাই</a>')
- +'</div></div>';}
-function filtered(){let list=PRODUCTS.slice();const q=$('q').value.trim().toLowerCase();
-  if(q)list=list.filter(p=>(p.name+' '+(p.description||'')+' '+(p.colour||'')).toLowerCase().includes(q));
-  const c=$('cat').value;if(c)list=list.filter(p=>p.category===c);
-  const pr=$('price').value;if(pr){const[a,b]=pr.split('-').map(Number);list=list.filter(p=>p.price>=a&&p.price<=b);}
-  const s=$('sort').value;if(s==='low')list.sort((a,b)=>a.price-b.price);if(s==='high')list.sort((a,b)=>b.price-a.price);
-  if(s==='pop')list.sort((a,b)=>(b.review_count||0)-(a.review_count||0));return list;}
-function renderGrid(){const list=filtered();$('grid').innerHTML=list.map(cardHTML).join('')||'<p>কোনো পণ্য পাওয়া যায়নি।</p>';$('count').textContent=list.length+'টি পণ্য দেখানো হচ্ছে।';}
-['q','cat','price','sort'].forEach(id=>$(id).addEventListener('input',renderGrid));
-function toggleSave(id,btn){saved=saved.includes(id)?saved.filter(x=>x!==id):[...saved,id];localStorage.setItem('df_saved',JSON.stringify(saved));btn.classList.toggle('on',saved.includes(id));renderSaved();}
-function renderSaved(){const list=PRODUCTS.filter(p=>saved.includes(p.id));$('savedGrid').innerHTML=list.map(cardHTML).join('');$('savedNote').style.display=list.length?'none':'block';}
-function pushRecent(id){recent=[id,...recent.filter(x=>x!==id)].slice(0,6);localStorage.setItem('df_recent',JSON.stringify(recent));renderRecent();}
-function renderRecent(){const list=recent.map(id=>PRODUCTS.find(p=>p.id===id)).filter(Boolean);$('recentGrid').innerHTML=list.map(cardHTML).join('');$('recentNote').style.display=list.length?'none':'block';}
-function related(p){return PRODUCTS.filter(x=>x.id!==p.id&&(x.category===p.category||x.material===p.material)).slice(0,3);}
-function openDetail(id){const p=PRODUCTS.find(x=>x.id===id);if(!p)return;pushRecent(id);
-  let rev='';if(p.reviews&&p.reviews.length){rev='<h3>রিভিউ</h3>'+p.reviews.map(r=>'<div class="review">'+stars(r.rating)+'<b>'+r.name+'</b><br>'+r.text+'</div>').join('');}
-  else rev='<p class="note">এখনো কোনো রিভিউ নেই — কিনে প্রথম রিভিউ দিন।</p>';
-  $('detailBody').innerHTML='<img src="'+p.image_url+'" alt="'+p.name+'"><h2 style="margin-top:8px">'+p.name+'</h2>'
-  +'<div class="price">'+tk(p.price)+'</div><p>'+(p.description||'')+'</p>'
-  +'<p class="meta">'+colourDot(p)+'রং: '+(p.colour||'-')+' • কাপড়: '+(p.material||'-')+' • সাইজ: '+((p.sizes||[]).join(', ')||p.size||'-')+'</p>'
-  +'<div>'+ratingLine(p)+'</div>'+stockLine(p)
-  +(p.stock>0?'<a class="btn" href="'+waLink(p)+'" target="_blank">অর্ডার করুন</a>':'<p><b>স্টক শেষ</b> — হোয়াটসঅ্যাপে জানালে স্টক এলে খবর দেবো।</p>')
-  +rev+'<h3 style="margin-top:12px">এটার সাথে মানাবে</h3><div class="grid">'+related(p).map(cardHTML).join('')+'</div>';
-  $('detail').style.display='block';}
-function closeDetail(){$('detail').style.display='none';}
-$('detail').addEventListener('click',e=>{if(e.target.id==='detail')closeDetail();});
-function renderReviews(){let all=[];PRODUCTS.forEach(p=>(p.reviews||[]).forEach(r=>all.push({p:p.name,...r})));
-  $('reviewList').innerHTML=all.length?all.map(r=>'<div class="review">'+stars(r.rating)+'<b>'+r.name+'</b> — '+r.p+'<br>'+r.text+'</div>').join('')
-  :'<p class="note">এখনো কোনো রিভিউ জমা হয়নি। প্রথম কিনে রিভিউ দিলে এখানে দেখাবে — রিভিউ শুধু আসল ক্রেতারটাই দেখানো হয়।</p>';}
-function renderTable(){const ch=SHOP.size_chart||[];$('sizeTable').innerHTML='<tr><th>সাইজ</th><th>উচ্চতা (সেমি)</th><th>ওজন (কেজি)</th></tr>'
-  +ch.map(r=>'<tr><td><b>'+r.size+'</b></td><td>'+r.height_cm[0]+'–'+r.height_cm[1]+'</td><td>'+r.weight_kg[0]+'–'+r.weight_kg[1]+'</td></tr>').join('');}
-function renderInfo(){const d=SHOP;$('deliveryInfo').innerHTML='<ul><li>ঢাকার ভিতরে ডেলিভারি চার্জ ৳'+(d.delivery_dhaka||150)+' — সময় '+(d.delivery_time_dhaka||'২-৩ দিন')+'</li>'
-  +'<li>ঢাকার বাইরে ডেলিভারি চার্জ ৳'+(d.delivery_outside||150)+' — সময় '+(d.delivery_time_outside||'৩-৫ দিন')+'</li>'
-  +'<li>পেমেন্ট: ক্যাশ অন ডেলিভারি — পণ্য হাতে পেয়ে টাকা দিন।</li><li>অর্ডারের পর দোকান থেকে ফোনে নিশ্চিত করা হবে।</li></ul>';
-  $('returnInfo').innerHTML='<ul><li>'+(d.return_policy||'৭ দিনের মধ্যে সহজ রিটার্ন/এক্সচেঞ্জ।')+'</li><li>সাইজ না মিললে বিনামূল্যে এক্সচেঞ্জ।</li><li>রিটার্ন করতে হোয়াটসঅ্যাপে "রিটার্ন করতে চাই" লিখে অর্ডার নম্বর দিন।</li></ul>';
-  $('trackBtn').href='https://wa.me/'+WA;}
 $('trackNo').addEventListener('input',()=>{const v=$('trackNo').value.trim();$('trackBtn').href=v?'https://wa.me/'+WA+'?text='+encodeURIComponent('আমার অর্ডারটি ট্র্যাক করতে চাই: '+v):'https://wa.me/'+WA;});
 function copyTrack(){const v=$('trackNo').value.trim();if(!v){alert('আগে অর্ডার নম্বর লিখুন');return;}navigator.clipboard&&navigator.clipboard.writeText(v);alert('নম্বর কপি হয়েছে — হোয়াটসঅ্যাপে গিয়ে পাঠান');}
-function fillTryon(){$('tryonDress').innerHTML=PRODUCTS.map(p=>'<option value="'+p.image_url+'">'+p.name+' — '+tk(p.price)+'</option>').join('');}
-let tryonPhoto=null;
-$('tryonFile').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=ev=>{const im=new Image();im.onload=()=>{tryonPhoto=im;drawTryon();};im.src=ev.target.result;};r.readAsDataURL(f);});
-$('tryonDress').addEventListener('change',drawTryon);
-function drawTryon(){const c=$('tryonCanvas'),x=c.getContext('2d');x.clearRect(0,0,500,500);x.fillStyle='#fff';x.fillRect(0,0,500,500);
-  if(tryonPhoto){const s=Math.min(500/tryonPhoto.width,500/tryonPhoto.height);const w=tryonPhoto.width*s,h=tryonPhoto.height*s;x.drawImage(tryonPhoto,(500-w)/2,(500-h)/2,w,h);}
-  const dress=new Image();dress.crossOrigin='anonymous';dress.onload=()=>{x.globalAlpha=.92;const w=230,h=230*dress.height/dress.width;x.drawImage(dress,135,190,w,h);x.globalAlpha=1;
-  x.fillStyle='#6E1423';x.font='15px sans-serif';x.fillText('প্রিভিউ — আসল ফিট নয়',12,24);};
-  dress.src=$('tryonDress').value;}
-/* ---- lightweight 3D: pointer tilt + hero parallax (transform only) ---- */
+/* ---- lightweight 3D: pointer tilt (transform only) ---- */
 (function(){
   if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   const fine=matchMedia('(hover: hover) and (pointer: fine)').matches;
-  const hero=document.querySelector('.hero'),scene=document.querySelector('.hero-scene');
-  let hx=0,hy=0,drift=0;
-  const applyHero=()=>{if(scene)scene.style.transform='rotateX('+hx.toFixed(2)+'deg) rotateY('+hy.toFixed(2)+'deg) translateY('+drift.toFixed(1)+'px)';};
-  if(fine){
-    let raf=0,lastCard=null,px=0,py=0;
-    document.addEventListener('pointermove',e=>{
-      const card=e.target.closest?e.target.closest('.card'):null;
-      if(card!==lastCard){if(lastCard){lastCard.style.transform='';lastCard.classList.remove('tilting');}lastCard=card;}
-      if(!card)return;
-      const r=card.getBoundingClientRect();
-      px=(e.clientX-r.left)/r.width-0.5; py=(e.clientY-r.top)/r.height-0.5;
-      if(raf)return;
-      raf=requestAnimationFrame(()=>{raf=0;if(!lastCard)return;lastCard.classList.add('tilting');lastCard.style.transform='rotateX('+(-py*12).toFixed(2)+'deg) rotateY('+(px*12).toFixed(2)+'deg)';});
-    },{passive:true});
-    if(hero){
-      hero.addEventListener('pointermove',e=>{
-        const r=hero.getBoundingClientRect();
-        hy=((e.clientX-r.left)/r.width-0.5)*6; hx=-((e.clientY-r.top)/r.height-0.5)*6; applyHero();
-      },{passive:true});
-      hero.addEventListener('pointerleave',()=>{hx=0;hy=0;applyHero();});
-    }
-  }
-  if(scene){
-    let sRaf=0;
-    addEventListener('scroll',()=>{
-      if(sRaf)return;
-      sRaf=requestAnimationFrame(()=>{sRaf=0;drift=Math.max(0,Math.min(12,scrollY*0.05));if(scrollY<innerHeight)applyHero();});
-    },{passive:true});
-  }
+  if(!fine)return;
+  let raf=0,lastCard=null;
+  document.addEventListener('pointermove',e=>{
+    const card=e.target.closest?e.target.closest('.card'):null;
+    if(card!==lastCard){if(lastCard){lastCard.style.transform='';lastCard.classList.remove('tilting');}lastCard=card;}
+    if(!card)return;
+    const r=card.getBoundingClientRect();
+    const px=(e.clientX-r.left)/r.width-0.5, py=(e.clientY-r.top)/r.height-0.5;
+    if(raf)return;
+    raf=requestAnimationFrame(()=>{raf=0;if(!lastCard)return;lastCard.classList.add('tilting');lastCard.style.transform='rotateX('+(-py*12).toFixed(2)+'deg) rotateY('+(px*12).toFixed(2)+'deg)';});
+  },{passive:true});
 })();
 load();
 </script>
